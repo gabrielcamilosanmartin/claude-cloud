@@ -8,10 +8,15 @@ Script de configuración del entorno en claude.ai:
 
 ```bash
 #!/bin/bash
+# versión 2
 set -euo pipefail
 git clone -q --depth 1 https://github.com/gabrielcamilosanmartin/claude-cloud.git /tmp/claude-cloud
 bash /tmp/claude-cloud/setup.sh
 ```
+
+**Después de cambiar este repo, sube el número de `# versión` en el script del entorno** y
+guarda el entorno. claude.ai guarda la máquina ya preparada unos días y no vuelve a correr el
+script mientras este no cambie: sin ese paso, las sesiones nuevas no toman el cambio.
 
 Lo usa [OpenSpec UI](https://github.com/gabrielcamilosanmartin/openspec-ui) (botón Encender).
 Es público a propósito: no contiene nada secreto, y el script de configuración del entorno
